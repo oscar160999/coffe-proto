@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Coffee Paradise",
+    "slug": "coffee-paradise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "coffeeparadise",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3D2314"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.coffeeparadise.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3D2314"
+      },
+      "package": "com.coffeeparadise.app",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-secure-store",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b3c1518c-1e59-4c54-acac-c932d95d6d48"
+      }
+    }
+  }
+}
